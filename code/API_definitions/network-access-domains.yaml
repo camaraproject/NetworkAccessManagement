@@ -13,7 +13,7 @@ info:
     devices into those segments.
 
     A Trust Domain lets an API Consumer express *intent* — "these devices should share a private network with this
-    Wi-Fi/Thread configuration and these policies" — which the API Provider translates into configuration on the
+    Wi-Fi configuration and these policies" — which the API Provider translates into configuration on the
     subscriber's network access equipment. The API also enumerates the subscriber's services and service sites so an
     API Consumer can target the correct account and location.
 
@@ -103,7 +103,7 @@ info:
     ## Discovering API Provider capabilities
     Different API Providers support different access types, security modes, and limits. Call
     `GET /trust-domains/capabilities` **before** creating a Trust Domain to discover what the target API Provider
-    supports (Wi-Fi/Thread variants, policy ranges, configuration limits). Capabilities describe what the
+    supports (Wi-Fi variants, policy ranges, configuration limits). Capabilities describe what the
     *API Provider* offers, as opposed to `accessDetails`, which is what an *API Consumer* requests.
 
     <!-- CAMARA:MANDATORY:authorization-and-authentication:BEGIN -->
@@ -333,7 +333,7 @@ paths:
         Capabilities describe supported access types, policy constraints, and configuration limits.
 
         This endpoint enables API Consumers to discover:
-        - Which access types are supported (Wi-Fi variants, Thread modes, etc.)
+        - Which access types are supported (Wi-Fi variants and security modes)
         - What policy types are available
         - Operational limits and constraints
         - Advanced features and configuration options
