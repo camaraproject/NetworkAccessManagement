@@ -130,7 +130,7 @@ components:
             - On update (PATCH), the list replaces the previous list entirely when included.
               Partial merge semantics are not defined; API Consumers MUST supply the
               complete desired configuration for this field.
-            - At least one entry is always required (`minItems: 1`, at most `maxItems: 4`); an empty
+            - At least one entry is always required (`minItems: 1`; `maxItems` sets the upper bound); an empty
               array is rejected with `400 INVALID_ARGUMENT`. A Trust Domain cannot exist with no valid
               admittance method.
 
@@ -138,8 +138,8 @@ components:
             - The API Provider MUST validate that the requested access types and their
               properties conform to its advertised capabilities
               (via GET /trust-domains/capabilities).
-            - API Providers MAY enforce additional constraints (e.g., SSID uniqueness,
-              channel restrictions, Thread dataset rules) based on local policy.
+            - API Providers MAY enforce additional constraints (e.g., SSID uniqueness)
+              based on local policy.
 
             **Deployment Behavior**
             - All Network Access Devices configured with this Trust Domain MUST apply all
